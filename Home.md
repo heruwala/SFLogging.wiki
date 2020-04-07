@@ -4,7 +4,8 @@ Welcome to the SFLogging wiki!
 
 Once the package is deployed, to test the functionality, paste the following code in Execute Anonymous Developer console
 
-`SavePoint sp = Database.setSavepoint();
+`
+SavePoint sp = Database.setSavepoint();
 Log.push('MyClass.methodA');
 	insert new Account (name = 'Test');
 	Log.push('MyClass.methodB');
@@ -21,7 +22,8 @@ Log.push('MyClass.methodA');
 	Log.message('Doing something else');
 Log.pop();
 Database.rollback(sp);
-Log.emit();`
+Log.emit();
+`
 
 ## Example of embedding logger in your Apex Code
 Add a Demo Class
