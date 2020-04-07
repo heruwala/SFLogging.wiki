@@ -11,10 +11,13 @@ Log.push('MyClass.methodA');
 		Log.message('Doing something');
 		insert new Account (name = 'Test');
 	Log.pop();
+
 	List<Account> accounts = [select Id from Account];
-    Log.push('MyClass.methodC');
-    List<Account> accounts2 = [select Id from Account];
-    Log.pop();
+
+        Log.push('MyClass.methodC');
+        List<Account> accounts2 = [select Id from Account];
+        Log.pop();
+
 	Log.message('Doing something else');
 Log.pop();
 Database.rollback(sp);
