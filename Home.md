@@ -44,4 +44,9 @@ Test the class by pasting `MalformedQuery.TestMalformedQuery();` in Debug > Exec
 
 ### Some Commands
 Create a Package Version: 
+
 `sfdx force:package:version:create -p SFLogging -d force-app -x -w 10`
+
+`sfdx force:source:push` `-f` for forcing
+
+`sfdx force:source:pull`
