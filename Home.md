@@ -1,8 +1,13 @@
 Welcome to the SFLogging wiki!
 
-## Deploy the package
+## Install the unlocked package in your Org
+Package Installation URL: https://login.salesforce.com/packaging/installPackage.apexp?p0=04t1U0000058XjyQAE
 
-Once the package is deployed, to test the functionality, paste the following code in Execute Anonymous Developer console
+## Test the functionality
+Once the package is installed, to test the functionality, 
+
+1. Open the Event Logger App and Developer console in the Browser side by side and
+1. paste and execute the following code in Debug > Execute Anonymous Window 
 
 SavePoint sp = Database.setSavepoint();
 Log.push('MyClass.methodA');
@@ -20,6 +25,7 @@ Log.pop();
 Database.rollback(sp);
 Log.emit();
 
+
 ## Example of embedding logger in your Apex Code
 Add a Demo Class
 
@@ -34,4 +40,8 @@ public class MalformedQuery {
     }
 }
 
-Test the class by pasting `MalformedQuery.TestMalformedQuery();` in the developer console.
+Test the class by pasting `MalformedQuery.TestMalformedQuery();` in Debug > Execute Anonymous Window in the developer console.
+
+### Some Commands
+Create a Package Version: 
+`sfdx force:package:version:create -p SFLogging -d force-app -x -w 10`
