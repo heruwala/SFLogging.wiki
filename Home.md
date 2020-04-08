@@ -32,14 +32,14 @@ Log.emit();
 ```
 
 ## Example of embedding logger in your Apex Code
-Add a Demo Class
+Add a Demo Class CustomLogEventDemo.TestSOQLTolerance
 
 ```java
 
-public class MalformedQuery {
-  public static void TestMalformedQuery(){
-    Log.push('MalformedQuery.TestMalformedQuery');
-      Log.message('Testing Malformed Query');
+public class CustomLogEventDemo{
+  public static void TestSOQLTolerance(){
+    Log.push('MalformedQuery.TestSOQLTolerance');
+      Log.message('Testing SOQL Tolerance Logging');
       
       Opportunity[] opps = [SELECT Name,NextStep FROM Opportunity];
       opps = [SELECT Name,Probability,StageName FROM Opportunity];
@@ -50,7 +50,7 @@ public class MalformedQuery {
 }
 ```
 
-Test the class by pasting `MalformedQuery.TestMalformedQuery();` in Debug > Execute Anonymous Window in the developer console.
+Test the Logging by pasting `CustomLogEventDemo.TestSOQLTolerance();` in Debug > Execute Anonymous Window in the developer console.
 
 ### Some Commands
 Create a Package Version: 
