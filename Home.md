@@ -3,30 +3,33 @@ Welcome to the SFLogging wiki!
 ## Install the unlocked package in your Org
 Package Installation URL: https://login.salesforce.com/packaging/installPackage.apexp?p0=04t1U0000058XjyQAE
 
-<script src="https://gist.github.com/heruwala/8093d9574f38d02130f8b6676d724ece.js"></script>
-
 ## Test the functionality
 Once the package is installed, to test the functionality, 
 
 1. Open the Event Logger App and Developer console in the Browser side by side and
 1. paste and execute the following code in Debug > Execute Anonymous Window 
 
-SavePoint sp = Database.setSavepoint();
-Log.push('MyClass.methodA');
-insert new Account (name = 'Test');
-Log.push('MyClass.methodB');
-Log.message('Doing something');
-insert new Account (name = 'Test');
-Log.pop();
-List<Account> accounts = [select Id from Account];
-Log.push('MyClass.methodC');
-List<Account> accounts2 = [select Id from Account];
-Log.pop();
-Log.message('Doing something else');
-Log.pop();
-Database.rollback(sp);
-Log.emit();
+```java
 
+Log.push('MyClass.methodA'); 
+  insert new Account (name = 'Test'); 
+  Log.push('MyClass.methodB'); 
+    Log.message('Doing something'); 
+    insert new Account (name = 'Test'); 
+  Log.pop(); 
+  
+  List accounts = [select Id from Account]; 
+  
+  Log.push('MyClass.methodC'); 
+    List accounts2 = [select Id from Account]; 
+  Log.pop(); 
+  Log.message('Doing something else'); 
+Log.pop(); 
+
+Database.rollback(sp); 
+
+Log.emit();
+```
 
 ## Example of embedding logger in your Apex Code
 Add a Demo Class
