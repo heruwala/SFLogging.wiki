@@ -39,7 +39,7 @@ Add a Demo Class
 public class MalformedQuery {
   public static void TestMalformedQuery(){
     Log.push('MalformedQuery.TestMalformedQuery');
-		  Log.message('Testing Malformed Query');
+      Log.message('Testing Malformed Query');
       
       Opportunity[] opps = [SELECT Name,NextStep FROM Opportunity];
       opps = [SELECT Name,Probability,StageName FROM Opportunity];
