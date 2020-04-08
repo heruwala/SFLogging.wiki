@@ -34,16 +34,21 @@ Log.emit();
 ## Example of embedding logger in your Apex Code
 Add a Demo Class
 
+```java
+
 public class MalformedQuery {
-    public static void TestMalformedQuery(){
-        Log.push('MalformedQuery.TestMalformedQuery');
-			Log.message('Testing Malformed Query');
-        	Opportunity[] opps = [SELECT Name,NextStep FROM Opportunity];
-        	opps = [SELECT Name,Probability,StageName FROM Opportunity];
-        Log.pop();
-    	Log.emit();   
-    }
+  public static void TestMalformedQuery(){
+    Log.push('MalformedQuery.TestMalformedQuery');
+		  Log.message('Testing Malformed Query');
+      
+      Opportunity[] opps = [SELECT Name,NextStep FROM Opportunity];
+      opps = [SELECT Name,Probability,StageName FROM Opportunity];
+    Log.pop();
+
+    Log.emit();
+  }
 }
+```
 
 Test the class by pasting `MalformedQuery.TestMalformedQuery();` in Debug > Execute Anonymous Window in the developer console.
 
