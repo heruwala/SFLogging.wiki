@@ -3,6 +3,8 @@ Welcome to the SFLogging wiki!
 ## Install the unlocked package in your Org
 Package Installation URL: https://login.salesforce.com/packaging/installPackage.apexp?p0=04t1U0000058XjyQAE
 
+<script src="https://gist.github.com/heruwala/8093d9574f38d02130f8b6676d724ece.js"></script>
+
 ## Test the functionality
 Once the package is installed, to test the functionality, 
 
