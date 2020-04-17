@@ -32,7 +32,7 @@ Log.emit();
 ```
 
 ## Example of embedding logger in your Apex Code
-Add a Demo Class CustomLogEventDemo.TestSOQLTolerance
+In your developer console, add a Demo Class CustomLogEventDemo.apxc
 
 ```java
 
