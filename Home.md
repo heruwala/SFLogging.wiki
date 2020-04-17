@@ -1,12 +1,14 @@
 Welcome to the SFLogging wiki!
 
-## Install the unlocked package in your Org
+# Install the unlocked package in your Org
 Package Installation URL: https://login.salesforce.com/packaging/installPackage.apexp?p0=04t1U0000058XjyQAE
 
-## Test the functionality
+# Test the functionality
+below are two demonstrations:
+## Example of Streaming logs
 Once the package is installed, to test the functionality, 
 
-1. Open the Event Logger App and Developer console in the Browser side by side and
+1. From the Salesforce App Launcher, open the Event Logger App and Developer console in the Browser side by side and
 1. paste and execute the following code in Debug > Execute Anonymous Window 
 
 ```java
@@ -31,8 +33,10 @@ Database.rollback(sp);
 Log.emit();
 ```
 
+You would notice the logs streamed to `Streaming Component` Tab as well as in the `Log Monitor` utility bar
+
 ## Example of embedding logger in your Apex Code
-In your developer console, add a Demo Class CustomLogEventDemo.apxc
+Again, in your developer console, add a Demo Class CustomLogEventDemo.apxc
 
 ```java
 
@@ -51,6 +55,8 @@ public class CustomLogEventDemo{
 ```
 
 Test the Logging by pasting `CustomLogEventDemo.TestSOQLTolerance();` in Debug > Execute Anonymous Window in the developer console.
+
+You would notice the logs streamed one more time, however since there was SOQL tolerance threshold hit, the event was logged to a custom object which can be viewed by navigating to the third tab `Log Recordings`
 
 ### Some Commands
 Create a Package Version: 
