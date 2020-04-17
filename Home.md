@@ -2,14 +2,14 @@ Welcome to the SFLogging wiki!
 
 This component is part of a Comprehensive Logging strategy, it plays a role of capturing custom logs and tracing into Apex code. For a broader logging strategy, refer to the [GitBook](https://app.gitbook.com/@ecfmg/s/salesforce-comprehensive-logging-guide/).
 
-# Install the unlocked package in your Org
-Package Installation URL: 
+# Unlocked Package Installation
+Install the unlocked package in your Org using below URL: 
 
 https://login.salesforce.com/packaging/installPackage.apexp?p0=04t1U0000058XjyQAE
 
 # Test the functionality
 below are two demonstrations:
-## Example of Streaming logs
+## Example of Streaming logs/tracing
 Once the package is installed, to test the functionality, 
 
 1. From the Salesforce App Launcher, open the Event Logger App and Developer console in the Browser side by side and
@@ -46,7 +46,7 @@ Again, in your developer console, add a Demo Class CustomLogEventDemo.apxc
 
 public class CustomLogEventDemo{
   public static void TestSOQLTolerance(){
-    Log.push('MalformedQuery.TestSOQLTolerance');
+    Log.push('CustomLogEventDemo.TestSOQLTolerance');
       Log.message('Testing SOQL Tolerance Logging');
       
       Opportunity[] opps = [SELECT Name,NextStep FROM Opportunity];
