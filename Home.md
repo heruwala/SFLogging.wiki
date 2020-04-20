@@ -24,15 +24,13 @@ Log.push('MyClass.methodA');
     insert new Account (name = 'Test'); 
   Log.pop(); 
   
-  List accounts = [select Id from Account]; 
+  account[] accounts = [select Id from Account]; 
   
   Log.push('MyClass.methodC'); 
-    List accounts2 = [select Id from Account]; 
+    account[] accounts2 = [select Id from Account]; 
   Log.pop(); 
   Log.message('Doing something else'); 
 Log.pop(); 
-
-Database.rollback(sp); 
 
 Log.emit();
 ```
