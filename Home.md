@@ -18,16 +18,16 @@ Once the package is installed, to test the functionality,
 ```java
 
 Log.push('MyClass.methodA'); 
-  insert new Account (name = 'Test'); 
+  insert new Task (Subject = 'Test'); 
   Log.push('MyClass.methodB'); 
     Log.message('Doing something'); 
-    insert new Account (name = 'Test'); 
+    insert new Task (Subject = 'Test'); 
   Log.pop(); 
   
-  account[] accounts = [select Id from Account]; 
+  Task[] tasks = [select Id from Task]; 
   
   Log.push('MyClass.methodC'); 
-    account[] accounts2 = [select Id from Account]; 
+    Task[] tasks2 = [select Id from Task]; 
   Log.pop(); 
   Log.message('Doing something else'); 
 Log.pop(); 
