@@ -62,9 +62,18 @@ You would notice the logs streamed one more time, however since there was SOQL t
 
 ### Some Commands
 Create a Package Version: 
+* Creating Package Version
 
 `sfdx force:package:version:create -p SFLogging -d force-app -x -w 10`
+* Deploy code to org
 
 `sfdx force:source:push` `-f` for forcing
+* Pull code from scratch org
 
 `sfdx force:source:pull`
+* Install package
+
+`sfdx force:package:install --package 04t1U0000058YTBQA2 -u scratch-org-user@yourOwnOrg.org`
+* Generate Password for your scratch org
+
+`sfdx force:user:password:generate -u MyScratchOrg1`
