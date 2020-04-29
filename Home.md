@@ -1,11 +1,11 @@
 Welcome to the SFLogging wiki!
 
-This component is part of a Comprehensive Logging strategy, it plays a role of capturing custom logs and tracing into Apex code. For a broader logging strategy, refer to the [GitBook](https://app.gitbook.com/@ecfmg/s/salesforce-comprehensive-logging-guide/).
+This component is part of a Comprehensive Logging strategy, it plays the role of capturing custom logs and tracing into Apex code. For a broader logging strategy, refer to the [GitBook](https://app.gitbook.com/@ecfmg/s/salesforce-comprehensive-logging-guide/).
 
 # Unlocked Package Installation
 Install the unlocked package in your Org using below URL: 
 
-https://login.salesforce.com/packaging/installPackage.apexp?p0=04t1U0000058XjyQAE
+https://login.salesforce.com/packaging/installPackage.apexp?p0=04t1U0000058YTBQA2
 
 # Test the functionality
 below are two demonstrations:
